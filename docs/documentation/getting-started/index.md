@@ -38,4 +38,4 @@ We're excited you're here! :blue_heart:
 
 ![This won't be fun to clean up...](https://owlbert.io/images/popper.gif)
 
-(')l.,.,.,..,(')
+<Image align="center" src="https://files.readme.io/440ff247885f538753b3dcf80c5237f1c0e6abe8833403573499fdaa64cfe897-Adobe_Express_-_file.png" />
