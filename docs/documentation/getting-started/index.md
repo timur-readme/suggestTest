@@ -39,3 +39,8 @@ We're excited you're here! :blue_heart:
 ![This won't be fun to clean up...](https://owlbert.io/images/popper.gif)
 
 <Image align="center" src="https://files.readme.io/0b1ddc4faefda4e484090d6c8a99dc26a6f9e5074db785960b6412c55e789b1b-45159ee0-ff2d-43c9-a7db-c307439c1913_removalai_preview.png" />
+
+| ssszslzzz | zzxzxxzzxxz | zxxzzzzzzzzz |
+| :-------- | :---------- | :----------- |
+|           |             |              |
+|           |             |              |
