@@ -38,4 +38,6 @@ We're excited you're here! :blue_heart:
 
 ![This won't be fun to clean up...](https://owlbert.io/images/popper.gif)
 
-<Image align="center" src="https://files.readme.io/8516e96c65ed21fd9426d2418caf54196bfb19089fa62c632b0e492879acddab-image_bg_removed.png.png" />
+<Image align="left" src="https://files.readme.io/12234704879c117bcdc65ddb111fa508c6049a60fcec5ea4a37f3c70b137da37-image_bg_removed.png.png" />
+
+This is a test paragraph that includes the transparent image
