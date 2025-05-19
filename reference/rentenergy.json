@@ -1,0 +1,254 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "version": "1.0.0",
+    "title": "Tron Energy Rental API",
+    "description": "Tron Energy Rental API"
+  },
+  "servers": [
+    {
+      "url": "https://tronrg.com"
+    }
+  ],
+  "tags": [
+    {
+      "name": "Energy Rental",
+      "description": "Operations related to energy rental"
+    }
+  ],
+  "paths": {
+    "/rentenergy": {
+      "post": {
+        "summary": "Rent Energy",
+        "description": "",
+        "operationId": "rentenergy",
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["apikey", "address", "duration", "amount"],
+                "properties": {
+                  "apikey": {
+                    "type": "string",
+                    "description": "Api key from the Telegram Bot"
+                  },
+                  "address": {
+                    "type": "string",
+                    "description": "TRC20 address for energy reception"
+                  },
+                  "duration": {
+                    "type": "integer",
+                    "description": "Duration of energy rental in hours. Only 1 hour is available now. Example: 1"
+                  },
+                  "amount": {
+                    "type": "integer",
+                    "description": "Amount of energy to be rented (32000-10000000). Example: 65000, 131000, 262000"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer" },
+                    "message": { "type": "string" },
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "balance": { "type": "string" },
+                        "cost": { "type": "number" },
+                        "txid": { "type": "string" }
+                      }
+                    }
+                  }
+                },
+                "examples": {
+                  "New Example": {
+                    "summary": "New Example",
+                    "value": {
+                      "code": 200,
+                      "message": "SUCCESS",
+                      "data": {
+                        "balance": "500.0",
+                        "cost": 32.5,
+                        "txid": "abc123xyz"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer" },
+                    "message": { "type": "string" },
+                    "data": { "type": "object" }
+                  }
+                },
+                "examples": {
+                  "New Example 1": {
+                    "value": {
+                      "code": 400,
+                      "message": "Bad request. Possible issues: invalid address, invalid duration, invalid amount.",
+                      "data": {}
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer" },
+                    "message": { "type": "string" },
+                    "data": { "type": "object" }
+                  }
+                },
+                "examples": {
+                  "New Example 1": {
+                    "value": {
+                      "code": 401,
+                      "message": "Authentication failed for API key.",
+                      "data": {}
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "402": {
+            "description": "Payment Required",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer" },
+                    "message": { "type": "string" },
+                    "data": { "type": "object" }
+                  }
+                },
+                "examples": {
+                  "New Example 1": {
+                    "value": {
+                      "code": 402,
+                      "message": "Insufficient balance.",
+                      "data": {}
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer" },
+                    "message": { "type": "string" },
+                    "data": { "type": "object" }
+                  }
+                },
+                "examples": {
+                  "New Example 1": {
+                    "value": {
+                      "code": 403,
+                      "message": "User is blocked.",
+                      "data": {}
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "detail": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "loc": { "type": "array", "items": { "type": "string" } },
+                          "msg": { "type": "string" },
+                          "type": { "type": "string" }
+                        }
+                      }
+                    }
+                  }
+                },
+                "examples": {
+                  "New Example 1": {
+                    "value": {
+                      "detail": [
+                        {
+                          "loc": ["body", "field_name"],
+                          "msg": "Invalid value",
+                          "type": "type_error"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "code": { "type": "integer" },
+                    "message": { "type": "string" },
+                    "data": { "type": "object" }
+                  }
+                },
+                "examples": {
+                  "New Example 2": {
+                    "value": {
+                      "code": 500,
+                      "message": "An error occurred on the server.",
+                      "data": {}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {}
+  }
+}
