@@ -9,7 +9,7 @@ Welcome to ReadMe! :owlbert:
 
 You're on your way to building an awesome developer hub! Here's some of the things you'll want to check out. \{id}
 
-[/coins/`{id}`/contract/`{contract_address}`/market\_chart](/reference/contract-address-market-chart)
+[/coins/\{id\}/contract/\{contract_address\}/market\_chart](/reference/contract-address-market-chart)
 
 # 📝 Customize your docs
 
