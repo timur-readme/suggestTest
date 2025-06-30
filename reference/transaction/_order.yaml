@@ -1,0 +1,11 @@
+- transactions
+- trackingid
+- transactionstransactionid
+- paymentmethods
+- paywalls
+- paywalltrackingid
+- paywallspaywalluid
+- publictransactionslanding-infotransactionid
+- payout
+- payoutexternalreference
+- shop-balance
