@@ -1,0 +1,1049 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "customer-module",
+    "version": "3.3"
+  },
+  "servers": [
+    {
+      "url": "https://api-sandbox.payretailers.com/api/v1/customers"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "sec0": {
+        "type": "http",
+        "scheme": "basic"
+      }
+    }
+  },
+  "security": [
+    {
+      "sec0": []
+    }
+  ],
+  "paths": {
+    "/": {
+      "post": {
+        "summary": "Create Customer",
+        "description": "",
+        "operationId": "create-customer",
+        "parameters": [
+          {
+            "name": "Ocp-Apim-Subscription-Key",
+            "in": "header",
+            "description": "The subscription key has a length of 32 characters and will be provided within the API keys. Will be available for new integrations from July 24th onwards.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "notificationUrl",
+                  "country",
+                  "language",
+                  "registeredAccounts"
+                ],
+                "properties": {
+                  "uniqueCustomerIdentifier": {
+                    "type": "string",
+                    "description": "\u003Cstrong style=\"color:red\"\u003ERequired if a personalId is not provided\u003C/strong\u003E\u003Cbr\u003EYour unique identifier for the Customer"
+                  },
+                  "notificationUrl": {
+                    "type": "string",
+                    "description": "The URL where the Customer event webhooks will be sent."
+                  },
+                  "country": {
+                    "type": "string",
+                    "description": "Country of the Customer"
+                  },
+                  "personalId": {
+                    "type": "string",
+                    "description": "\u003Cstrong style=\"color:red\"\u003ERequired if a uniqueCustomerIdentifier is not provided\u003C/strong\u003E\u003Cbr\u003EPersonal Id of the Customer."
+                  },
+                  "firstName": {
+                    "type": "string",
+                    "description": "The customer's first name. Numbers and special characters are not allowed, except þ, ð, ç, ñ, accent marks (´, `, á, é, í, ó, ú, à, è, ì, ò, ù, ä, ë, ï, ö, ü, â, ê, î, ô, û), diacritical marks (~), diaereses (ë), hyphens (-), commas (,) and apostrophe (').\u003Cbr\u003E**Length:** up to 30 chars"
+                  },
+                  "lastName": {
+                    "type": "string",
+                    "description": "The customer's last name. Numbers and special characters are not allowed, except þ, ð, ç, ñ, accent marks (´, `, á, é, í, ó, ú, à, è, ì, ò, ù, ä, ë, ï, ö, ü, â, ê, î, ô, û), diacritical marks (~), diaereses (ë), hyphens (-), commas (,) and apostrophe (').\u003Cbr\u003E**Length:** up to 30 chars"
+                  },
+                  "address": {
+                    "type": "string",
+                    "description": "The user's address.\u003Cbr\u003E**Length:** up to 255 chars"
+                  },
+                  "city": {
+                    "type": "string",
+                    "description": "The user's city. Numbers and special characters are not allowed, except for þ, ð, ç, ñ, accent marks (á, à, é, ó, ô, â), diacritical marks (~), diaereses (ë), dashes (-), commas (,) and apostrophe (').\u003Cbr\u003E**Length:** up to 60 chars."
+                  },
+                  "zip": {
+                    "type": "string",
+                    "description": "The Customer's post code. Only numbers and \"-\" are allowed.  Special characters, such as +,$,() and letters [A-Z], are not allowed"
+                  },
+                  "state": {
+                    "type": "string",
+                    "description": "The Customer's state or province."
+                  },
+                  "phone": {
+                    "type": "string",
+                    "description": "The Customer's phone number. Numbers and special characters, such as +,-, and (), are allowed.\u003Cbr\u003E**Length:** from 7 to 15 digits"
+                  },
+                  "email": {
+                    "type": "string",
+                    "description": "The customer's email address. Will be used by the system to send checkout instructions."
+                  },
+                  "language": {
+                    "type": "string",
+                    "description": "The Customer's language."
+                  },
+                  "registeredAccounts": {
+                    "type": "array",
+                    "description": "An array of the accounts registered for the Customer.",
+                    "items": {
+                      "properties": {
+                        "bankName": {
+                          "type": "string",
+                          "description": "Name of the Customer's bank"
+                        },
+                        "accountNumber": {
+                          "type": "string",
+                          "description": "Customer's account number"
+                        },
+                        "accountAgencyNumber": {
+                          "type": "string",
+                          "description": "Customer's account agency number"
+                        },
+                        "accountTypeCode": {
+                          "type": "string",
+                          "description": "Customer's account type code"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  }
+                }
+              },
+              "examples": {
+                "Create Customer": {
+                  "value": {
+                    "uniqueCustomerIdentifier": "PERM850515MDFPRD32",
+                    "notificationUrl": "https://payment-form.payretailers.com/notification",
+                    "country": "MX",
+                    "personalId": "PERM850515MDFPRD32",
+                    "firstName": "John",
+                    "lastName": "Doe",
+                    "address": "República de Perú 177",
+                    "city": "Ciudad de México",
+                    "zip": "06010",
+                    "state": "Ciudad de México",
+                    "phone": "5299999999999",
+                    "email": "test@payretailers.com",
+                    "language": "ES",
+                    "registeredAccounts": [
+                      {
+                        "bankName": "test",
+                        "accountNumber": "test",
+                        "accountAgencyNumber": "test",
+                        "accountTypeCode": "test"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "202",
+            "content": {
+              "text/plain": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "400",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/{uniqueCustomerIdentifier}/virtual-accounts/{virtualAccountId}/deactivate": {
+      "patch": {
+        "summary": "Deactivate Virtual Account",
+        "description": "",
+        "operationId": "deactivate-virtual-account",
+        "parameters": [
+          {
+            "name": "uniqueCustomerIdentifier",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "name": "virtualAccountId",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "name": "Ocp-Apim-Subscription-Key",
+            "in": "header",
+            "description": "The subscription key has a length of 32 characters and will be provided within the API keys. Will be available for new integrations from July 24th onwards.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "204",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "400",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false,
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+
+              },
+              "examples": {
+                "Request Example": {
+                  "value": {
+                    "deactivationReason": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/{uniqueCustomerIdentifier}": {
+      "get": {
+        "summary": "Get Customer",
+        "description": "",
+        "operationId": "get-customer",
+        "parameters": [
+          {
+            "name": "uniqueCustomerIdentifier",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "name": "Ocp-Apim-Subscription-Key",
+            "in": "header",
+            "description": "The subscription key has a length of 32 characters and will be provided within the API keys. Will be available for new integrations from July 24th onwards.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{\n    \"uniqueCustomerIdentifier\": \"PERM850515MDFPRD32\",\n    \"isActive\": \"true\",\n    \"deactivationReason\": \"test\",\n    \"createdDate\": \"2024-04-13T08:30:00Z\",\n    \"editedDate\": \"2024-04-13T08:30:00Z\",\n    \"notificationUrl\": \"https://payment-form.payretailers.com/notification\",\n    \"countryCode\": \"MX\",\n    \"personalId\": \"PERM850515MDFPRD32\",\n    \"firstName\": \"John\",\n    \"lastName\": \"Doe\",\n    \"address\": \"República de Perú 177\",\n    \"city\": \"Ciudad de Mexico\",\n    \"postalCode\": \"06010\",\n    \"state\": \"Ciudad de Mexico\",\n    \"phone\": \"5299999999999\",\n    \"email\": \"test@payretailers.com\",\n    \"language\": \"ES\",\n    \"registeredAccounts\": [\n        {\n            \"bankName\": \"string\",\n            \"accountNumber\": \"string\",\n            \"accountAgencyNumber\": \"string\",\n            \"accountTypeCode\": \"string\"\n        }\n    ],\n    \"virtualAccounts\": [\n        {\n            \"id\": \"string\",\n            \"paymentMethod\": \"string\",\n            \"isDefault\": \"true\",\n            \"isActive\": \"true\",\n            \"deactivationReason\": \"string\",\n            \"createdDate\": \"datetime\",\n            \"editedDate\": \"datetime\",\n            \"data\": [\n                {\n                    \"id\": \"integer\",\n                    \"type\": \"string\",\n                    \"value\": \"object\"\n                }\n            ]\n        }\n    ]\n}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "uniqueCustomerIdentifier": {
+                      "type": "string",
+                      "example": "PERM850515MDFPRD32"
+                    },
+                    "isActive": {
+                      "type": "string",
+                      "example": "true"
+                    },
+                    "deactivationReason": {
+                      "type": "string",
+                      "example": "test"
+                    },
+                    "createdDate": {
+                      "type": "string",
+                      "example": "2024-04-13T08:30:00Z"
+                    },
+                    "editedDate": {
+                      "type": "string",
+                      "example": "2024-04-13T08:30:00Z"
+                    },
+                    "notificationUrl": {
+                      "type": "string",
+                      "example": "https://payment-form.payretailers.com/notification"
+                    },
+                    "countryCode": {
+                      "type": "string",
+                      "example": "MX"
+                    },
+                    "personalId": {
+                      "type": "string",
+                      "example": "PERM850515MDFPRD32"
+                    },
+                    "firstName": {
+                      "type": "string",
+                      "example": "John"
+                    },
+                    "lastName": {
+                      "type": "string",
+                      "example": "Doe"
+                    },
+                    "address": {
+                      "type": "string",
+                      "example": "República de Perú 177"
+                    },
+                    "city": {
+                      "type": "string",
+                      "example": "Ciudad de Mexico"
+                    },
+                    "postalCode": {
+                      "type": "string",
+                      "example": "06010"
+                    },
+                    "state": {
+                      "type": "string",
+                      "example": "Ciudad de Mexico"
+                    },
+                    "phone": {
+                      "type": "string",
+                      "example": "5299999999999"
+                    },
+                    "email": {
+                      "type": "string",
+                      "example": "test@payretailers.com"
+                    },
+                    "language": {
+                      "type": "string",
+                      "example": "ES"
+                    },
+                    "registeredAccounts": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "bankName": {
+                            "type": "string",
+                            "example": "string"
+                          },
+                          "accountNumber": {
+                            "type": "string",
+                            "example": "string"
+                          },
+                          "accountAgencyNumber": {
+                            "type": "string",
+                            "example": "string"
+                          },
+                          "accountTypeCode": {
+                            "type": "string",
+                            "example": "string"
+                          }
+                        }
+                      }
+                    },
+                    "virtualAccounts": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "example": "string"
+                          },
+                          "paymentMethod": {
+                            "type": "string",
+                            "example": "string"
+                          },
+                          "isDefault": {
+                            "type": "string",
+                            "example": "true"
+                          },
+                          "isActive": {
+                            "type": "string",
+                            "example": "true"
+                          },
+                          "deactivationReason": {
+                            "type": "string",
+                            "example": "string"
+                          },
+                          "createdDate": {
+                            "type": "string",
+                            "example": "datetime"
+                          },
+                          "editedDate": {
+                            "type": "string",
+                            "example": "datetime"
+                          },
+                          "data": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "id": {
+                                  "type": "string",
+                                  "example": "integer"
+                                },
+                                "type": {
+                                  "type": "string",
+                                  "example": "string"
+                                },
+                                "value": {
+                                  "type": "string",
+                                  "example": "object"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "400",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      },
+      "put": {
+        "summary": "Update Customer",
+        "description": "",
+        "operationId": "update-customer",
+        "parameters": [
+          {
+            "name": "uniqueCustomerIdentifier",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "name": "Ocp-Apim-Subscription-Key",
+            "in": "header",
+            "description": "The subscription key has a length of 32 characters and will be provided within the API keys. Will be available for new integrations from July 24th onwards.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "notificationUrl",
+                  "country",
+                  "language"
+                ],
+                "properties": {
+                  "uniqueCustomerIdentifier": {
+                    "type": "string",
+                    "description": "\u003Cstrong style=\"color:red\"\u003ERequired if a personalId is not provided\u003C/strong\u003E\u003Cbr\u003EYour unique identifier for the Customer"
+                  },
+                  "notificationUrl": {
+                    "type": "string",
+                    "description": "The URL where the Customer event webhooks will be sent."
+                  },
+                  "country": {
+                    "type": "string",
+                    "description": "Country of the Customer"
+                  },
+                  "personalId": {
+                    "type": "string",
+                    "description": "\u003Cstrong style=\"color:red\"\u003ERequired if a uniqueCustomerIdentifier is not provided\u003C/strong\u003E\u003Cbr\u003EPersonal Id of the Customer."
+                  },
+                  "firstName": {
+                    "type": "string",
+                    "description": "The customer's first name. Numbers and special characters are not allowed, except þ, ð, ç, ñ, accent marks (´, `, á, é, í, ó, ú, à, è, ì, ò, ù, ä, ë, ï, ö, ü, â, ê, î, ô, û), diacritical marks (~), diaereses (ë), hyphens (-), commas (,) and apostrophe (').\u003Cbr\u003E**Length:** up to 30 chars"
+                  },
+                  "lastName": {
+                    "type": "string",
+                    "description": "The customer's last name. Numbers and special characters are not allowed, except þ, ð, ç, ñ, accent marks (´, `, á, é, í, ó, ú, à, è, ì, ò, ù, ä, ë, ï, ö, ü, â, ê, î, ô, û), diacritical marks (~), diaereses (ë), hyphens (-), commas (,) and apostrophe (').\u003Cbr\u003E**Length:** up to 30 chars"
+                  },
+                  "address": {
+                    "type": "string",
+                    "description": "The Customer's address.\u003Cbr\u003E**Length:** up to 255 chars"
+                  },
+                  "city": {
+                    "type": "string",
+                    "description": "The user's city. Numbers and special characters are not allowed, except for þ, ð, ç, ñ, accent marks (á, à, é, ó, ô, â), diacritical marks (~), diaereses (ë), dashes (-), commas (,) and apostrophe (').\u003Cbr\u003E**Length:** up to 60 chars."
+                  },
+                  "zip": {
+                    "type": "string",
+                    "description": "The Customer's post code. Only numbers and \"-\" are allowed.  Special characters, such as +,$,() and letters [A-Z], are not allowed"
+                  },
+                  "state": {
+                    "type": "string",
+                    "description": "The Customer's state or province."
+                  },
+                  "phone": {
+                    "type": "string",
+                    "description": "The Customer's phone number. Numbers and special characters, such as +,-, and (), are allowed.\u003Cbr\u003E**Length:** from 7 to 15 digits"
+                  },
+                  "email": {
+                    "type": "string",
+                    "description": "The customer's email address. Will be used by the system to send checkout instructions."
+                  },
+                  "language": {
+                    "type": "string",
+                    "description": "The Customer's language."
+                  },
+                  "registeredAccounts": {
+                    "type": "array",
+                    "description": "An array of the accounts registered for the Customer.",
+                    "items": {
+                      "properties": {
+                        "bankName": {
+                          "type": "string",
+                          "description": "Name of the Customer's bank"
+                        },
+                        "accountNumber": {
+                          "type": "string",
+                          "description": "Customer's account number"
+                        },
+                        "accountAgencyNumber": {
+                          "type": "string",
+                          "description": "Customer's account agency number"
+                        },
+                        "accountTypeCode": {
+                          "type": "string",
+                          "description": "Customer's account type code"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  }
+                }
+              },
+              "examples": {
+                "Update Customer": {
+                  "value": {
+                    "uniqueCustomerIdentifier": "PERM850515MDFPRD32",
+                    "notificationUrl": "https://payment-form.payretailers.com/notification",
+                    "country": "MX",
+                    "personalId": "PERM850515MDFPRD32",
+                    "firstName": "John",
+                    "lastName": "Doe",
+                    "address": "República de Perú 177",
+                    "city": "Ciudad de México",
+                    "zip": "06010",
+                    "state": "Ciudad de México",
+                    "phone": "5299999999999",
+                    "email": "test@payretailers.com",
+                    "language": "ES",
+                    "registeredAccounts": [
+                      {
+                        "bankName": "test",
+                        "accountNumber": "test",
+                        "accountAgencyNumber": "test",
+                        "accountTypeCode": "test"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "204",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "400",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/{uniqueCustomerIdentifier}/activate": {
+      "patch": {
+        "summary": "Activate Customer",
+        "description": "",
+        "operationId": "activate-customer",
+        "parameters": [
+          {
+            "name": "uniqueCustomerIdentifier",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "name": "Ocp-Apim-Subscription-Key",
+            "in": "header",
+            "description": "The subscription key has a length of 32 characters and will be provided within the API keys. Will be available for new integrations from July 24th onwards.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "204",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "400",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/{uniqueCustomerIdentifier}/deactivate": {
+      "patch": {
+        "summary": "Deactivate Customer",
+        "description": "",
+        "operationId": "deactivate-customer",
+        "parameters": [
+          {
+            "name": "uniqueCustomerIdentifier",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "name": "Ocp-Apim-Subscription-Key",
+            "in": "header",
+            "description": "The subscription key has a length of 32 characters and will be provided within the API keys. Will be available for new integrations from July 24th onwards.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "deactivationReason": {
+                    "type": "string",
+                    "description": "Reason for the Customer's deactivation"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "204",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "400",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false,
+        "x-readme": {
+          "code-samples": [
+            {
+              "language": "text",
+              "code": "{\n    \"deactivationReason\": \"test\"\n}",
+              "name": "Deactivate Customer"
+            }
+          ],
+          "samples-languages": [
+            "text"
+          ]
+        }
+      }
+    },
+    "/{uniqueCustomerIdentifier}/virtual-accounts": {
+      "get": {
+        "summary": "Get Customer's Virtual Accounts",
+        "description": "",
+        "operationId": "get-customers-virtual-accounts",
+        "parameters": [
+          {
+            "name": "uniqueCustomerIdentifier",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "name": "Ocp-Apim-Subscription-Key",
+            "in": "header",
+            "description": "The subscription key has a length of 32 characters and will be provided within the API keys. Will be available for new integrations from July 24th onwards.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{\n    \"uniqueCustomerIdentifier\": \"PERM850515MDFPRD32\",\n    \"virtualAccounts\": [\n        {\n            \"id\": \"string\",\n            \"paymentMethod\": \"string\",\n            \"isDefault\": \"boolean\",\n            \"isActive\": \"boolean\",\n            \"deactivationReason\": \"string\",\n            \"createdDate\": \"datetime\",\n            \"editedDate\": \"datetime\",\n            \"data\": [\n                {\n                    \"id\": \"integer\",\n                    \"type\": \"string\",\n                    \"value\": \"object\"\n                }\n            ]\n        }\n    ]\n}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "uniqueCustomerIdentifier": {
+                      "type": "string",
+                      "example": "PERM850515MDFPRD32"
+                    },
+                    "virtualAccounts": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "example": "string"
+                          },
+                          "paymentMethod": {
+                            "type": "string",
+                            "example": "string"
+                          },
+                          "isDefault": {
+                            "type": "string",
+                            "example": "boolean"
+                          },
+                          "isActive": {
+                            "type": "string",
+                            "example": "boolean"
+                          },
+                          "deactivationReason": {
+                            "type": "string",
+                            "example": "string"
+                          },
+                          "createdDate": {
+                            "type": "string",
+                            "example": "datetime"
+                          },
+                          "editedDate": {
+                            "type": "string",
+                            "example": "datetime"
+                          },
+                          "data": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "id": {
+                                  "type": "string",
+                                  "example": "integer"
+                                },
+                                "type": {
+                                  "type": "string",
+                                  "example": "string"
+                                },
+                                "value": {
+                                  "type": "string",
+                                  "example": "object"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "400",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    },
+    "/{uniqueCustomerIdentifier}/virtual-accounts/{virtualAccountId}/activate": {
+      "patch": {
+        "summary": "Activate Virtual Account",
+        "description": "",
+        "operationId": "activate-virtual-account",
+        "parameters": [
+          {
+            "name": "uniqueCustomerIdentifier",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "name": "virtualAccountId",
+            "in": "path",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "name": "Ocp-Apim-Subscription-Key",
+            "in": "header",
+            "description": "The subscription key has a length of 32 characters and will be provided within the API keys. Will be available for new integrations from July 24th onwards.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "200",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "400",
+            "content": {
+              "application/json": {
+                "examples": {
+                  "Result": {
+                    "value": "{}"
+                  }
+                },
+                "schema": {
+                  "type": "object",
+                  "properties": {
+
+                  }
+                }
+              }
+            }
+          }
+        },
+        "deprecated": false
+      }
+    }
+  },
+  "x-readme": {
+    "headers": [],
+    "explorer-enabled": true,
+    "proxy-enabled": true
+  },
+  "x-readme-fauxas": true
+}
