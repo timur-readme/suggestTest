@@ -61,3 +61,13 @@ This is a test paragraph
   ad minim veniam, quis nostrud exercitation ullamco. Excepteur sint
   occaecat cupidatat non proident!
 </Accordion>
+
+<details>
+<summary style={{color: '#007bff'}}>Click to <strong>expand</strong></summary>
+
+<HTMLBlock>{`
+<ul style="list-style-type: circle; margin-left: 20px;">
+  <li>To edit or delete a field, click the 3 dots at the end of a field row and select <strong>Settings</strong>, then select the required option.</li>
+ </ul>
+`}</HTMLBlock>
+</details>
