@@ -21,13 +21,7 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<Image align="left" width="300px" src="https://files.readme.io/ca0363892687c8cd357fd63553765f9151d175c95d05919207a20fba4e5cad63-Screenshot_2025-07-18_at_09.40.41.png" />
-
-<br />
-
-<br />
-
-<br />
+<Image align="center" width="300px" src="https://files.readme.io/ca0363892687c8cd357fd63553765f9151d175c95d05919207a20fba4e5cad63-Screenshot_2025-07-18_at_09.40.41.png" />
 
 <br />
 
@@ -37,29 +31,7 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<Image align="left" width="600px" src="https://files.readme.io/adc30b759bf5750f6f1fdfe50bc5dc11ab119fdd34b9dbf1d95d2803312e4b07-37896" />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
+<Image align="center" width="600px" src="https://files.readme.io/adc30b759bf5750f6f1fdfe50bc5dc11ab119fdd34b9dbf1d95d2803312e4b07-37896" />
 
 <br />
 
@@ -73,7 +45,7 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 ***Note**: You can still enroll in the stablecoin rewards program even if you do not hold PYUSD or USDG. However, you will only start earning rewards after you deposit PYUSD or USDG into your account.*
 
-<Image align="left" width="600px" src="https://files.readme.io/17f7b06e84597a0d914a3625a56a79823d4063c200adf0b3f352f04be4032280-37898" />
+<Image align="center" width="600px" src="https://files.readme.io/17f7b06e84597a0d914a3625a56a79823d4063c200adf0b3f352f04be4032280-37898" />
 
 <br />
 
@@ -89,7 +61,7 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<Image align="left" width="600px" src="https://files.readme.io/7f06d4cbec4a154bdac95c28d74623dc661c86100d186cca56d1575f21949d7d-37900" />
+<Image align="center" width="600px" src="https://files.readme.io/7f06d4cbec4a154bdac95c28d74623dc661c86100d186cca56d1575f21949d7d-37900" />
 
 <br />
 
@@ -97,7 +69,7 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<Image align="left" width="600px" src="https://files.readme.io/ac53614c201dee46963017901d62d6a082fefa163b07bf4520bc3781ae285928-37902" />
+<Image align="center" width="600px" src="https://files.readme.io/ac53614c201dee46963017901d62d6a082fefa163b07bf4520bc3781ae285928-37902" />
 
 <br />
 
