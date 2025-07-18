@@ -51,8 +51,6 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<br />
-
 2. Review and agree to the **Terms of Use** by selecting the checkbox. Then select **Continue**.
 
 <br />
