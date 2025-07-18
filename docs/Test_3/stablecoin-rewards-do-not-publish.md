@@ -93,7 +93,7 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
    **Note**: You can change your configuration settings at any time, even after  you enroll into the program.
 
-<Image align="left" width="300px" src="https://files.readme.io/39c05654f57f51a95076f44cd3e9f0d884a4c79800a950b5f331044eeaf35505-Screenshot_2025-07-18_at_09.42.49.png" />
+<Image align="center" width="300px" src="https://files.readme.io/39c05654f57f51a95076f44cd3e9f0d884a4c79800a950b5f331044eeaf35505-Screenshot_2025-07-18_at_09.42.49.png" />
 
 <br />
 
@@ -129,7 +129,7 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<Image align="left" width="600px" src="https://files.readme.io/b2812b9de8e1f2166ce68ce3a739a991a07ab1129f92dda4bd8509ff9e494185-Screenshot_2025-07-18_at_09.43.17.png" />
+<Image align="center" width="600px" src="https://files.readme.io/b2812b9de8e1f2166ce68ce3a739a991a07ab1129f92dda4bd8509ff9e494185-Screenshot_2025-07-18_at_09.43.17.png" />
 
 <br />
 
@@ -149,4 +149,4 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<Image align="left" width="600px" src="https://files.readme.io/3ddc8fe19326ed724729e9de8e2478ef6d84c1109fa4fdd9c03fb3b38879faf6-37908" />
+<Image align="center" width="600px" src="https://files.readme.io/3ddc8fe19326ed724729e9de8e2478ef6d84c1109fa4fdd9c03fb3b38879faf6-37908" />
