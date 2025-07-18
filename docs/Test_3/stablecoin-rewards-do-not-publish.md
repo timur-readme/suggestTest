@@ -29,11 +29,7 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<br />
-
 <Image align="center" width="600px" src="https://files.readme.io/adc30b759bf5750f6f1fdfe50bc5dc11ab119fdd34b9dbf1d95d2803312e4b07-37896" />
-
-<br />
 
 <br />
 
@@ -41,19 +37,9 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<br />
-
 ***Note**: You can still enroll in the stablecoin rewards program even if you do not hold PYUSD or USDG. However, you will only start earning rewards after you deposit PYUSD or USDG into your account.*
 
 <Image align="center" width="600px" src="https://files.readme.io/17f7b06e84597a0d914a3625a56a79823d4063c200adf0b3f352f04be4032280-37898" />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
 
 <br />
 
@@ -73,20 +59,6 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
 ## Updating your configuration settings
 
 1. If you need to change the vault and wallet that are configured to receive rewards, your organization’s admin can do so through the web dashboard. Select **Settings**, then **Stablecoin rewards** to start the process.
@@ -94,34 +66,6 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
    **Note**: You can change your configuration settings at any time, even after  you enroll into the program.
 
 <Image align="center" width="300px" src="https://files.readme.io/39c05654f57f51a95076f44cd3e9f0d884a4c79800a950b5f331044eeaf35505-Screenshot_2025-07-18_at_09.42.49.png" />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-\\
-
-<br />
-
-<br />
 
 <br />
 
@@ -133,19 +77,7 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
 3. Select your new vault and wallet, and click **Save.**
-
-<br />
 
 <br />
 
