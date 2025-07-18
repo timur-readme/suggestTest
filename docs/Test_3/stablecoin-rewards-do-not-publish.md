@@ -31,26 +31,6 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
 2. Review and agree to the **Terms of Use** by selecting the checkbox. Then select **Continue**.
 
 <br />
@@ -58,10 +38,6 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 <br />
 
 <Image align="left" width="600px" src="https://files.readme.io/adc30b759bf5750f6f1fdfe50bc5dc11ab119fdd34b9dbf1d95d2803312e4b07-37896" />
-
-<br />
-
-<br />
 
 <br />
 
@@ -109,41 +85,11 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
-<br />
-
-<br />
-
 4. For each eligible asset, select the **vault** and **wallet** in which you would like to receive rewards. If you do not have an existing wallet address, you will be prompted to create one first. Please create a wallet using the creating a deposit address instructions.
 
 <br />
 
 <Image align="left" width="600px" src="https://files.readme.io/7f06d4cbec4a154bdac95c28d74623dc661c86100d186cca56d1575f21949d7d-37900" />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
-
-<br />
 
 <br />
 
