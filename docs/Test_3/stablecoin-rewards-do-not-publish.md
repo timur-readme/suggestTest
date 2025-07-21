@@ -29,9 +29,14 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
+<HTMLBlock>{`
+<svg width="500" height="10" viewBox="0 0 500 10" xmlns="http://www.w3.org/2000/svg"></svg>
+`}</HTMLBlock>
+
 2. Review and agree to the **Terms of Use** by selecting the checkbox. Then select **Continue**.
 
 <br />
+
 <HTMLBlock>{`
 <svg width="500" height="10" viewBox="0 0 500 10" xmlns="http://www.w3.org/2000/svg"></svg>
 `}</HTMLBlock>
@@ -69,6 +74,7 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 5. Once you select the vault and wallet and hit save, you will be directed back to the stablecoin rewards page. Your **Status** will tell you if you’ve configured all your assets to a specific vault and wallet.
 
 <br />
+
 <HTMLBlock>{`
 <svg width="500" height="10" viewBox="0 0 500 10" xmlns="http://www.w3.org/2000/svg"></svg>
 `}</HTMLBlock>
