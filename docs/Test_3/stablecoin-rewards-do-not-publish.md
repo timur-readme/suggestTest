@@ -45,6 +45,10 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
+<HTMLBlock>{`
+<svg width="500" height="10" viewBox="0 0 500 10" xmlns="http://www.w3.org/2000/svg"></svg>
+`}</HTMLBlock>
+
 3. You will be directed to configure your accounts and wallets once you’ve accepted the terms of use. If you do not see the accounts immediately, please refresh your browser. Click the **pencil icon** next to **pending configuration** to configure the vault and wallet address in which you would like to receive rewards.
 
 <br />
