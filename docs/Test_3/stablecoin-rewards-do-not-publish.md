@@ -13,7 +13,7 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 **Note**: Organizations who have legal entities in Canada or the EU are not eligible for this program.
 
-<br />
+<p/>
 
 ## Self-serve enrollment
 
