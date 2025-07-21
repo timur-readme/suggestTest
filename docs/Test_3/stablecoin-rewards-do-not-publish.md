@@ -59,6 +59,8 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 ***Note**: You can still enroll in the stablecoin rewards program even if you do not hold PYUSD or USDG. However, you will only start earning rewards after you deposit PYUSD or USDG into your account.*
 
+<br />
+
 <Image align="left" width="600px" src="https://files.readme.io/17f7b06e84597a0d914a3625a56a79823d4063c200adf0b3f352f04be4032280-37898" />
 
 <br />
