@@ -53,6 +53,10 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
+<HTMLBlock>{`
+<svg width="500" height="10" viewBox="0 0 500 10" xmlns="http://www.w3.org/2000/svg"></svg>
+`}</HTMLBlock>
+
 ***Note**: You can still enroll in the stablecoin rewards program even if you do not hold PYUSD or USDG. However, you will only start earning rewards after you deposit PYUSD or USDG into your account.*
 
 <Image align="left" width="600px" src="https://files.readme.io/17f7b06e84597a0d914a3625a56a79823d4063c200adf0b3f352f04be4032280-37898" />
@@ -75,6 +79,10 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
+<HTMLBlock>{`
+<svg width="500" height="10" viewBox="0 0 500 10" xmlns="http://www.w3.org/2000/svg"></svg>
+`}</HTMLBlock>
+
 5. Once you select the vault and wallet and hit save, you will be directed back to the stablecoin rewards page. Your **Status** will tell you if you’ve configured all your assets to a specific vault and wallet.
 
 <br />
@@ -86,6 +94,10 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 <Image align="left" width="600px" src="https://files.readme.io/ac53614c201dee46963017901d62d6a082fefa163b07bf4520bc3781ae285928-37902" />
 
 <br />
+
+<HTMLBlock>{`
+<svg width="500" height="10" viewBox="0 0 500 10" xmlns="http://www.w3.org/2000/svg"></svg>
+`}</HTMLBlock>
 
 ## Updating your configuration settings
 
@@ -101,6 +113,10 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 
 <br />
 
+<HTMLBlock>{`
+<svg width="500" height="10" viewBox="0 0 500 10" xmlns="http://www.w3.org/2000/svg"></svg>
+`}</HTMLBlock>
+
 2. Select the pencil next to **pending configuration** to open the configuration settings.
 
 <br />
@@ -112,6 +128,10 @@ You can enroll in the stablecoin rewards program in a self-serve manner through 
 <Image align="left" width="600px" src="https://files.readme.io/b2812b9de8e1f2166ce68ce3a739a991a07ab1129f92dda4bd8509ff9e494185-Screenshot_2025-07-18_at_09.43.17.png" />
 
 <br />
+
+<HTMLBlock>{`
+<svg width="500" height="10" viewBox="0 0 500 10" xmlns="http://www.w3.org/2000/svg"></svg>
+`}</HTMLBlock>
 
 3. Select your new vault and wallet, and click **Save.**
 
