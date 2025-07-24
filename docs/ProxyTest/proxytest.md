@@ -301,16 +301,16 @@ In this case, what you will need to do is make 2 additions in [Vault Proxy](ref:
 > 📘 It can be applied to request headers, body, and the path. See the example below where the "Signature" object is passed with the value `{{requestHashSignature}}` as well as in the header called "Signature" and the URL.
 
 2. You will add `preProcessor` object with:
-1. `preProcessor.code` is `calculatehash` to achieve this type of pre-processing;
-2. `preProcessor.params` has 5 fields, the values are defined by you depending on the provider's requirements.
-1. Required parameters:
-1. `algorithm`: The algorithm to calculate the specified payload. (i.e. md5)
-2. `payload`: A string to calculate the hash with placeholders, like `{{cardNumber}}` and other placeholders included in the request body. Before calculating the hash data, placeholders will be replaced with actual data so that the signature will include actual values.
-2. Optional parameters:
-1. `hashEncoding`: The format of the desired result after calculating the payload with the specified algorithm (i.e. base64, hex). It's an optional field that is by default hex.
-2. `payloadEncoding`: If you want to set how data should be escaped, you can use this parameter. (i.e., for calculating the hash of JSON, set payloadEncoding to application/json).
-3. `letterCase`: Some providers require the resulting hash to be in uppercase. In that case, pass "`uppercase`" as a value.
-4. `key`: Some hashing algorithms accept an additional string key that is used in the calculation of the hash.
+3. `preProcessor.code` is `calculatehash` to achieve this type of pre-processing;
+4. `preProcessor.params` has 5 fields, the values are defined by you depending on the provider's requirements.
+5. Required parameters:
+6. `algorithm`: The algorithm to calculate the specified payload. (i.e. md5)
+7. `payload`: A string to calculate the hash with placeholders, like `{{cardNumber}}` and other placeholders included in the request body. Before calculating the hash data, placeholders will be replaced with actual data so that the signature will include actual values.
+8. Optional parameters:
+9. `hashEncoding`: The format of the desired result after calculating the payload with the specified algorithm (i.e. base64, hex). It's an optional field that is by default hex.
+10. `payloadEncoding`: If you want to set how data should be escaped, you can use this parameter. (i.e., for calculating the hash of JSON, set payloadEncoding to application/json).
+11. `letterCase`: Some providers require the resulting hash to be in uppercase. In that case, pass "`uppercase`" as a value.
+12. `key`: Some hashing algorithms accept an additional string key that is used in the calculation of the hash.
 
 ```
 POST /payment/provider/providerId/proxy
