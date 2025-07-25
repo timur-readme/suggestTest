@@ -15,7 +15,7 @@ Astra supports an API-only Authorization feature for enterprise customers that s
 
 ### Step 01: Create a Client
 
-Sign up and create an Astra Sandbox Client here: https://dashboard-sandbox.astra.finance/
+Sign up and create an Astra Sandbox Client here: [https://dashboard-sandbox.astra.finance/](https://dashboard-sandbox.astra.finance/)
 
 ### Step 02: Enable Client for Trusted Authentication
 
@@ -24,7 +24,7 @@ Provided that your program is eligible and approved for Trusted Authentication, 
 If your application Authenticates Users through 2FA phone verification, then you are eligible for Trusted Authentication, providing a minimal, streamlined onboarding experience. If a User has Authenticated with your Client in the last 30 days, Astra will "trust" this Authentication and allow the User to bypass the Authentication step in our SDK.
 
 > 📘 **Note**
-> 
+>
 > Astra will require documentation from your business, detailing how you conduct Authentication. Please read Astra's [Guide to Trusted Authentication](https://docs.astra.finance/update/docs/trusted-authentication#/) guide for additional details.
 
 ### Step 03: Create User Profile
@@ -70,21 +70,21 @@ Response:
 ```
 
 > 📘 **Important Notes**
-> 
-> - Only provide one of `user_id`, `user_intent_id`, or `business_profile_id`
-> - Provide a `user_intent_id` if you are signing up the User for Astra's services (Authorizing)
-> - Provide a `user_id` if you are signing them in (Authenticating)  
-> - Provide a `business_profile_id` if you are signing up a business user (Authorizing)
-> - Please read Astra's [Guide to Trusted Authentication](https://docs.astra.finance/update/docs/trusted-authentication#/) for additional information.
+>
+> * Only provide one of `user_id`, `user_intent_id`, or `business_profile_id`
+> * Provide a `user_intent_id` if you are signing up the User for Astra's services (Authorizing)
+> * Provide a `user_id` if you are signing them in (Authenticating)
+> * Provide a `business_profile_id` if you are signing up a business user (Authorizing)
+> * Please read Astra's [Guide to Trusted Authentication](https://docs.astra.finance/update/docs/trusted-authentication#/) for additional information.
 
 ### Step 05: Partner Identity Verification Token
 
 Using the Session Token obtained from Step 04, call Astra's [POST Partner Identity Token endpoint](https://docs.astra.finance/reference/post_v1-partner-identity-token#/) to Authorize the User via API. The result of successfully calling this endpoint will result in the creation of an `access_token` and `refresh_token`. See the Appendix section below for recommendations on managing an `access_token`.
 
 > 📘 **Token Configuration**
-> 
-> - There is an optional `expires_in` field that if not supplied in the request, defaults to 7200. The `expires_in` field denotes how many seconds from issue the `access_token` will expire. The upper and lower bounds for the `expires_in` parameter are **86400** and **300** respectively.
-> - `UserConsentCapture` must be set to true. Any other value will result in a failed Authorization. By setting `UserConsentCapture` to `true`, you are confirming that the End-User has consented to Astra's [Terms](https://astrafi.com/terms/) and [Privacy Policy](https://astrafi.com/privacy/).
+>
+> * There is an optional `expires_in` field that if not supplied in the request, defaults to 7200. The `expires_in` field denotes how many seconds from issue the `access_token` will expire. The upper and lower bounds for the `expires_in` parameter are **86400** and **300** respectively.
+> * `UserConsentCapture` must be set to true. Any other value will result in a failed Authorization. By setting `UserConsentCapture` to `true`, you are confirming that the End-User has consented to Astra's [Terms](https://astrafi.com/terms/) and [Privacy Policy](https://astrafi.com/privacy/).
 
 Example request:
 
@@ -118,8 +118,8 @@ Response:
 
 Recommendations on managing an `access_token`:
 
-- **Refresh the access token when needed:**
-  - If you use an `access_token`, and it is expired, refresh it via [https://docs.astra.finance/reference/post_v1-oauth-token](https://docs.astra.finance/reference/post_v1-oauth-token)
-  - Optional: Keep track of the expiration date of an `access_token` and you can refresh it before you attempt to use it.
-- **Handle expired refresh tokens:**
-  - If your `refresh_token` is expired, then generate a new `access_token` / `refresh_token` pair via the [POST /v1/partner/identity/token](https://docs.astra.finance/update/reference/post_v1-partner-identity-token#/) resource.
+* **Refresh the access token when needed:**
+  * If you use an `access_token`, and it is expired, refresh it via [https://docs.astra.finance/reference/post\_v1-oauth-token](https://docs.astra.finance/reference/post_v1-oauth-token)
+  * Optional: Keep track of the expiration date of an `access_token` and you can refresh it before you attempt to use it.
+* **Handle expired refresh tokens:**
+  * If your `refresh_token` is expired, then generate a new `access_token` / `refresh_token` pair via the [POST /v1/partner/identity/token](https://docs.astra.finance/update/reference/post_v1-partner-identity-token#/) resource.
