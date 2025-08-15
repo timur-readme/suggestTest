@@ -6,6 +6,7 @@ metadata:
   robots: index
 ---
 <HTMLBlock>{`
+<div class="table-container">
 <table style="table-layout: fixed; width: 840px;">
   <thead>
     <tr>
@@ -54,9 +55,12 @@ metadata:
     </tr>
   </tbody>
 </table>
+</div>
 `}</HTMLBlock>
 
+
 <HTMLBlock>{`
+<div class="table-container">
 <table style="table-layout: fixed; width: 1100px;">
   <thead>
     <tr>
@@ -114,4 +118,5 @@ metadata:
     </tr>
   </tbody>
 </table>
+</div>
 `}</HTMLBlock>
