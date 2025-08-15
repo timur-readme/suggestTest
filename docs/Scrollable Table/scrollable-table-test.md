@@ -6,8 +6,7 @@ metadata:
   robots: index
 ---
 <HTMLBlock>{`
-<div class="table-container">
-<table style="table-layout: fixed; width: 840px;">
+<table style="table-layout: fixed; width: 840px; display: block; overflow-x: auto; white-space: nowrap; min-width: 100%;">
   <thead>
     <tr>
       <th style="text-align: left; width: 203px;">livenessType</th>
@@ -55,12 +54,9 @@ metadata:
     </tr>
   </tbody>
 </table>
-</div>
 `}</HTMLBlock>
 
-
 <HTMLBlock>{`
-<div class="table-container">
 <table style="table-layout: fixed; width: 1100px;">
   <thead>
     <tr>
@@ -118,5 +114,4 @@ metadata:
     </tr>
   </tbody>
 </table>
-</div>
 `}</HTMLBlock>
