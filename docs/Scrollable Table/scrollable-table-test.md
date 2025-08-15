@@ -57,7 +57,7 @@ metadata:
 `}</HTMLBlock>
 
 <HTMLBlock>{`
-<table style="table-layout: fixed; width: 1100px;">
+<table style="table-layout: fixed; width: 1100px; display: block; overflow-x: auto; white-space: nowrap; min-width: 100%;">
   <thead>
     <tr>
       <th style="text-align: left; width: 180px;">livenessType</th>
