@@ -9,7 +9,7 @@ hidden: false
 
 ## GraphQL Documentation
 
-<Embed typeOfEmbed="iframe" url="https://api-docs.sportradar.us/nhl/Sportradar_NHL_GraphQL.pdf" html="false" iframe="true" href="https://api-docs.sportradar.us/nhl/Sportradar_NHL_GraphQL.pdf" height="600px" width="700px" />
+<Embed typeOfEmbed="pdf" url="https://api-docs.sportradar.us/nhl/Sportradar_NHL_GraphQL.pdf" html="false" iframe="true" href="https://api-docs.sportradar.us/nhl/Sportradar_NHL_GraphQL.pdf" height="600px" width="700px" />
 
 <br />
 
