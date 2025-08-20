@@ -5,7 +5,7 @@ hidden: false
 ---
 ## GraphQL Workspace
 
-[https://api.sportradar.com/private\_poc/gql?api\_key=>](https://api.sportradar.com/private_poc/gql?api_key=>)
+[https://api.sportradar.com/private\_poc/gql?api\_key=>](https://api.sportradar.com/private_poc/)
 
 ## GraphQL Documentation
 
