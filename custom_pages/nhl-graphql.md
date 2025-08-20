@@ -14,7 +14,7 @@ hidden: false
 ## Frequently Asked Questions
 
 <p><strong>Q: How do I access the GraphQL Workspace?</strong></p>
-<p>A: Click the GraphQL Workspace link above and amend the URL with your API key (i.e.: api\_key={your_api_key}).</p>
+<p>A: Click the GraphQL Workspace link above and amend the URL with your API key (i.e.: api\_key=`{your_api_key}`).</p>
 
 <p><strong>Q: What format are date fields presented in?</strong></p>
 <p>A: When we present date only values we present these in the ISO 8601 standard format.<br />
