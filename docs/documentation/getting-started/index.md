@@ -19,7 +19,7 @@ Want to ease your users into it with some fancy marketing pages? You can enable 
 
 If you don't have an API, then no worries! ReadMe is great for any sort of documentation. But if you have an API, there are a few features to make your experience with ReadMe (and your users' experience with your developer hub!) a magical one:
 
-* **Upload your OpenAPI file:** First step is to describe your API to us! If you already have an OpenAPI file, there's lots of ways to upload it in the *API Reference* section. Our favorite is the GitHub Action, but you can use our CLI or you can upload it directly to the UI!
+* **Upload your OpenAPI file:** First step is to describe your API to us! If you already have an OpenAPI file, there's lots of ways to upload it in the _API Reference_ section. Our favorite is the GitHub Action, but you can use our CLI or you can upload it directly to the UI!
 * **Add API Keys:** Don't make your users hunt around for API keys. You can surface their API key [right in the docs](https://docs.readme.com/main/docs/personalized-docs), so they can play around with your API right inside ReadMe.
 * **Add Logs:** The coolest thing about ReadMe is you can add [real-time API Logs](https://docs.readme.com/main/docs/developer-dashboard) right to your docs, so you and your users can both see what's going on with their API. Trust us, it's magical!
 
@@ -28,11 +28,11 @@ If you don't have an API, then no worries! ReadMe is great for any sort of docum
 One of the best ways to know if you're nailing the dev experience is checking out how your users are interacting with both your docs and API.
 
 * **Documentation Metrics** let you see who's using your docs, what your best and worst pages are, what people are searching for and more!
-* **API Metrics** are a bit harder to set up (I promise we do our best to make it painless!), but once you set this up you'll know *everything* that's going on with your users!
+* **API Metrics** are a bit harder to set up (I promise we do our best to make it painless!), but once you set this up you'll know _everything_ that's going on with your users!
 
 # 💬 We're here to help!
 
-ReadMe has a *ton* of ways to make your docs the envy of any <Glossary>parliament</Glossary> (like that mouseover!). If you get stuck, [shoot us an email](mailto:support@readme.io) or use the Intercom widget on the bottom right of any page.
+ReadMe has a _ton_ of ways to make your docs the envy of any <Glossary>parliament</Glossary> (like that mouseover!). If you get stuck, [shoot us an email](mailto:support@readme.io) or use the Intercom widget on the bottom right of any page.
 
 We're excited you're here! :blue_heart:
 
@@ -45,6 +45,8 @@ This is a test paragraph
 ![](https://files.readme.io/b3aabd12a29608802c476c75fd9ddaa5bdff56c71d9fe0f555c0254b2378b3f8-image.png)
 
 > 📘 sssdsddssdfsfsfg
+>
+> mmmm,mm,,mm,m,
 
 > ❗️ warning
 
@@ -63,11 +65,11 @@ This is a test paragraph
 </Accordion>
 
 <details>
-<summary style={{color: '#007bff'}}>Click to <strong>expand</strong></summary>
+  <summary style={{color: '#007bff'}}>Click to <strong>expand</strong></summary>
 
-<HTMLBlock>{`
-<ul style="list-style-type: circle; margin-left: 20px;">
-  <li>To edit or delete a field, click the 3 dots at the end of a field row and select <strong>Settings</strong>, then select the required option.</li>
- </ul>
-`}</HTMLBlock>
+  <HTMLBlock>{`
+    <ul style="list-style-type: circle; margin-left: 20px;">
+      <li>To edit or delete a field, click the 3 dots at the end of a field row and select <strong>Settings</strong>, then select the required option.</li>
+     </ul>
+  `}</HTMLBlock>
 </details>
