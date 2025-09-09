@@ -68,9 +68,9 @@ This is a test paragraph
   <summary style={{color: '#007bff'}}>Click to <strong>expand</strong></summary>
 
   <HTMLBlock>{`
-                <ul style="list-style-type: circle; margin-left: 20px;">
-                  <li>To edit or delete a field, click the 3 dots at the end of a field row and select <strong>Settings</strong>, then select the required option.</li>
-                 </ul>
+                    <ul style="list-style-type: circle; margin-left: 20px;">
+                      <li>To edit or delete a field, click the 3 dots at the end of a field row and select <strong>Settings</strong>, then select the required option.</li>
+                     </ul>
   `}</HTMLBlock>
 </details>
 
@@ -85,8 +85,6 @@ This is a test paragraph
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Connection Timeout** | The time before timeout (or cancellation), in seconds, that Sigma waits for the query to return results.<br />The default is 120, or 2 minutes.<br />The maximum is 600, or 10 minutes. |
 | **Use friendly names** | This setting, which is on by default, makes column names from the data source more readable.<br />For example, a database column ORDER_NUMBER or OrderNumber appears as Order Number.   |
-
-
 
 <HTMLBlock>{`
 <table style="width: 100%; border-collapse: collapse;">
@@ -132,3 +130,54 @@ This is a test paragraph
 </tbody>
 </table>
 `}</HTMLBlock>
+
+<br />
+
+<HTMLBlock>{`
+<table style="width: 100%; border-collapse: collapse;">
+<thead>
+<tr>
+  <th style="border: 1px solid #ddd; padding: 8px;">Connection authentication</th>
+  <th style="border: 1px solid #ddd; padding: 8px;">Error message object <span class="no-wrap">prefix <sup>1</sup></span></th>
+  <th style="border: 1px solid #ddd; padding: 8px;">Root cause</th>
+  <th style="border: 1px solid #ddd; padding: 8px;">Resolution in Snowflake</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p>Non-OAuth<br>(basic or key pair)</p>
+</td>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p><code>SIGDS</code> or <code>SIGDS_WAL</code></p>
+</td>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p>The role used by the connection cannot access tables containing input table data and the edit log</p>
+</td>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p>In the write-back schema, grant the following privileges to the role used by the connection:<ul><li>On tables containing input table data (<code>SIGDS</code> prefix), grant <strong>ALL PRIVILEGES</strong></li><li>On the table containing the edit log (<code>SIGDS_WAL</code> prefix), grant <strong>INSERT</strong> and <strong>SELECT</strong></li></ul></p>
+</td>
+</tr>
+<tr>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p>OAuth</p>
+</td>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p><code>SIGDS_WAL</code></p>
+</td>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p>The role used by the connection&#39;s service account cannot access the table containing the edit log</p>
+</td>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p>In the write-back schema, grant the following privileges to the role used by the connection&#39;s service account:<ul><li>On the table containing the edit log (<code>SIGDS_WAL</code> prefix), grant <strong>INSERT</strong> and <strong>SELECT</strong></li></ul></p>
+</td>
+</tr>
+<tr>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p>OAuth</p>
+</td>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p><code>SIGDS</code></p>
+</td>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p>The role assigned to the user cannot access the tables containing input table data</p>
+</td>
+  <td style="border: 1px solid #ddd; padding: 8px;"><p>In the write-back schema, grant the following privileges to the role assigned to the user:<ul><li>On tables containing input table data (<code>SIGDS</code> prefix), grant <strong>ALL PRIVILEGES</strong></li></ul></p>
+</td>
+</tr>
+</tbody>
+</table>
+`}</HTMLBlock>
+
+```
+grant imported privileges on database snowflake to role {_SigmaServiceRole_};
+```
