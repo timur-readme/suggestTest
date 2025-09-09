@@ -86,6 +86,8 @@ This is a test paragraph
 | **Connection Timeout** | The time before timeout (or cancellation), in seconds, that Sigma waits for the query to return results.<br />The default is 120, or 2 minutes.<br />The maximum is 600, or 10 minutes. |
 | **Use friendly names** | This setting, which is on by default, makes column names from the data source more readable.<br />For example, a database column ORDER_NUMBER or OrderNumber appears as Order Number.   |
 
+
+
 <HTMLBlock>{`
 <table style="width: 100%; border-collapse: collapse;">
 <thead>
