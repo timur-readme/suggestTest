@@ -68,9 +68,9 @@ This is a test paragraph
   <summary style={{color: '#007bff'}}>Click to <strong>expand</strong></summary>
 
   <HTMLBlock>{`
-                    <ul style="list-style-type: circle; margin-left: 20px;">
-                      <li>To edit or delete a field, click the 3 dots at the end of a field row and select <strong>Settings</strong>, then select the required option.</li>
-                     </ul>
+                        <ul style="list-style-type: circle; margin-left: 20px;">
+                          <li>To edit or delete a field, click the 3 dots at the end of a field row and select <strong>Settings</strong>, then select the required option.</li>
+                         </ul>
   `}</HTMLBlock>
 </details>
 
@@ -178,6 +178,6 @@ This is a test paragraph
 </table>
 `}</HTMLBlock>
 
-```
+```sql
 grant imported privileges on database snowflake to role {_SigmaServiceRole_};
 ```
