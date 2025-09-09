@@ -68,9 +68,9 @@ This is a test paragraph
   <summary style={{color: '#007bff'}}>Click to <strong>expand</strong></summary>
 
   <HTMLBlock>{`
-        <ul style="list-style-type: circle; margin-left: 20px;">
-          <li>To edit or delete a field, click the 3 dots at the end of a field row and select <strong>Settings</strong>, then select the required option.</li>
-         </ul>
+            <ul style="list-style-type: circle; margin-left: 20px;">
+              <li>To edit or delete a field, click the 3 dots at the end of a field row and select <strong>Settings</strong>, then select the required option.</li>
+             </ul>
   `}</HTMLBlock>
 </details>
 
@@ -80,3 +80,8 @@ This is a test paragraph
 |                                                                                                                 |    |    |
 
 <br />
+
+|                        |                                                                                                                                                                                         |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Connection Timeout** | The time before timeout (or cancellation), in seconds, that Sigma waits for the query to return results.<br />The default is 120, or 2 minutes.<br />The maximum is 600, or 10 minutes. |
+| **Use friendly names** | This setting, which is on by default, makes column names from the data source more readable.<br />For example, a database column ORDER_NUMBER or OrderNumber appears as Order Number.   |
