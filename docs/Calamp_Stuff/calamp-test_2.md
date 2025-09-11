@@ -1,0 +1,18 @@
+---
+title: Calamp Test_2
+deprecated: false
+hidden: false
+metadata:
+  robots: index
+---
+| Name & Version | Filename | Type | Release Date | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| Quectel Serial Driver V2.2.5 | [Quectel_LTE&5G_Windows_USB_Driver_V2.2.5_for_CalAmp_20100110.zip](https://s3.amazonaws.com/files.developer.calamp.com/Private+Files/Tools_Utilities/Quectel_LTE%265G_Windows_USB_Driver_V2.2.5_for_CalAmp_20100110.zip) | Executable | 2020-07-09 | A driver required to connect to the serial interface for ATU-1300, LMU-1300, and LMU3040M. |
+| LMU Toolbox 2021.02.02 | [LMUToolbox_V41](https://s3.amazonaws.com/files.developer.calamp.com/Private+Files/Tools_Utilities/LMUToolbox_V41.zip) | Executable | 2021-02-02 | This latest version of Toolbox offers JPOD2 Configuration support. It decodes messages, serially push/pull with LMU's, UDP Receiver, and Configuration Editor. See File/About for release notes. |
+| LMU Toolbox 2020.08.31 | [LMUToolbox_V39.zip](https://s3.amazonaws.com/files.developer.calamp.com/Private+Files/Tools_Utilities/LMUToolbox_V39.zip) | Executable | 2020-08-31 | This version of Toolbox offers JPOD2 Configuration support. It decodes messages, serially push/pull with LMU's, UDP Receiver, and Configuration Editor. See File/About for release notes. |
+| LMU Toolbox 2020.06.03 | [LMUToolbox_V38.zip](https://s3.amazonaws.com/files.developer.calamp.com/Private+Files/Tools_Utilities/LMUToolbox_V38.zip) | Executable | 2020-06-03 | This version of Toolbox offers JPOD2 Configuration support. It decodes messages, serially push/pull with LMU's, UDP Receiver, and Configuration Editor. See File/About for release notes. |
+| LMU Manager 8.9.17.0 | [LMUMgr_8.9.17.0.exe](https://s3.amazonaws.com/files.developer.calamp.com/Private+Files/Tools_Utilities/LMUMgr_8.9.17.0.exe) | Executable | 2023-03-09 | A release of the LMU Manager development utility. This build includes PEG2 support. Must run as administrator. |
+| Excel Short Motion Log Decoder | [Type-5-ShortMotionLogDecoder.xlsx](https://s3.amazonaws.com/files.developer.calamp.com/Private+Files/Tools_Utilities/Type-5-ShortMotionLogDecoder.xlsx) | Excel | 2011-10-19 | Short Motion Logs (Type-5) can be pasted into this Excel sheet for a full decode of all the samples contained, per the format documented in the LM Direct Reference Guide. Note: LMU Decoder 1.2.1 added support to decode Short Motion Logs. |
+| Excel Scripting Tool | [Excel_Scripting.xlsx](https://s3.amazonaws.com/files.developer.calamp.com/Private+Files/Tools_Utilities/Excel_Scripting.xlsx) | Excel | 2013-07-18 | This Excel tool will allow the import of .csv script lines and assist in converting scripts to SMS or AT Commands. Also a helpfull tool in commenting and keeping track of the functionality of each section of the script. |
+| Add CRC16 to File | [AppendCRC16ToBin.zip](https://s3.amazonaws.com/files.developer.calamp.com/Private+Files/Tools_Utilities/AppendCRC16ToBin.zip) | Executable | 2012-12-13 | Necessary to add the CRC to the end of a CONFIG file in order to use the new serial configuration update added in 3.0a. |
+| Geo-Zone Spreadsheet Tool | [Geo-Zone_Formatter.xlsx](https://s3.amazonaws.com/files.developer.calamp.com/Private+Files/Tools_Utilities/Geo-Zone_Formatter.xlsx) | Excel | 2017-10-27 | This Excel tool will help users to obtain the Geo-zone Hex format that is needed to create .bin file using a Hex editor. |
