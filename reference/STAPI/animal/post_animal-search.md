@@ -23,8 +23,6 @@ hidden: false
 
 <br />
 
-<Recipe />
-
 <br />
 
 <br />
