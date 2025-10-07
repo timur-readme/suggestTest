@@ -36,13 +36,13 @@ ReadMe has a _ton_ of ways to make your docs the envy of any <Glossary>parliamen
 
 We're excited you're here! :blue_heart:
 
-![This won't be fun to clean up...](https://owlbert.io/images/popper.gif)
+<Image alt="This won't be fun to clean up..." border={false} src="https://owlbert.io/images/popper.gif" />
 
-<Image align="left" src="https://files.readme.io/12234704879c117bcdc65ddb111fa508c6049a60fcec5ea4a37f3c70b137da37-image_bg_removed.png.png" />
+<Image align="left" border={false} src="https://files.readme.io/12234704879c117bcdc65ddb111fa508c6049a60fcec5ea4a37f3c70b137da37-image_bg_removed.png.png" />
 
 This is a test paragraph
 
-![](https://files.readme.io/b3aabd12a29608802c476c75fd9ddaa5bdff56c71d9fe0f555c0254b2378b3f8-image.png)
+<Image border={false} src="https://files.readme.io/b3aabd12a29608802c476c75fd9ddaa5bdff56c71d9fe0f555c0254b2378b3f8-image.png" />
 
 > 📘 sssdsddssdfsfsfg
 >
@@ -68,9 +68,9 @@ This is a test paragraph
   <summary style={{color: '#007bff'}}>Click to <strong>expand</strong></summary>
 
   <HTMLBlock>{`
-                        <ul style="list-style-type: circle; margin-left: 20px;">
-                          <li>To edit or delete a field, click the 3 dots at the end of a field row and select <strong>Settings</strong>, then select the required option.</li>
-                         </ul>
+                            <ul style="list-style-type: circle; margin-left: 20px;">
+                              <li>To edit or delete a field, click the 3 dots at the end of a field row and select <strong>Settings</strong>, then select the required option.</li>
+                             </ul>
   `}</HTMLBlock>
 </details>
 
@@ -181,3 +181,7 @@ This is a test paragraph
 ```sql
 grant imported privileges on database snowflake to role {_SigmaServiceRole_};
 ```
+
+<br />
+
+TestTestTest docreference [End-to-End Tutorial: H\&M Kaggle Example](doc:end-to-end-tutorial-hm-kaggle-example)
