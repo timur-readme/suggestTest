@@ -82,7 +82,6 @@ With SEPA DD, it can take up to two business days for funds to be refunded to th
   <summary>
     <strong>APP Drop-in</strong>
   </summary>
-  <div>
 
 You can enable SEPA DD within your existing workflow.
 
@@ -95,9 +94,6 @@ Create an access token to authenticate in our API:
 - You provide your Fourthline API key.
 - You receive an `access_token`.
 
-<Recipe slug="create-access-token" title="Create access token" link="https://docs.fourthline.com/recipes/create-access-token#/" />
-
-  </div>
 </details>
 
 ## Test Details/Summary
