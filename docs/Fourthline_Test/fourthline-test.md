@@ -34,10 +34,10 @@ The number of business days it takes for funds to become available is called the
 ## SEPA Direct Debit availability
 
 <details>
-  <summary><strong>Fourthline supports receiving SEPA Direct Debit (SEPA DD) payments in EUR from the following countries:</strong></summary>
+  <summary>
+    <strong>Fourthline supports receiving SEPA Direct Debit (SEPA DD) payments in EUR from the following countries:</strong>
+  </summary>
 
-  <div>
-    
 | Country        | ISO Code | Country       | ISO Code |
 | -------------- | -------- | ------------- | -------- |
 | Austria        | AT       | Italy         | IT       |
@@ -63,19 +63,20 @@ The number of business days it takes for funds to become available is called the
   </div>
   <div>
     <div className="call-out--title">Note</div>
-    <div className="call-out--text">SEPA Direct Debit transactions must be denominated in <strong>EUR</strong>, but payments can originate from banks located in any <strong>SEPA member country</strong>.</div>
+    <div className="call-out--text">
+      SEPA Direct Debit transactions must be denominated in <strong>EUR</strong>, but payments can originate from banks located in any <strong>SEPA member country</strong>.
+    </div>
   </div>
 </div>
 
-  </div>
 </details>
 
 ## How to integrate
 
 <details>
-  <summary><strong>APP Drop-in</strong></summary>
-
-  <div>
+  <summary>
+    <strong>APP Drop-in</strong>
+  </summary>
 
 You can enable SEPA DD within your existing workflow. The instructions below describe only the additional steps required specifically for SEPA Direct Debit.
 
@@ -104,7 +105,11 @@ API Reference - [Create access token](ref:create-access-token)
   </div>
   <div>
     <div className="call-out--title">Important</div>
-    <div className="call-out--text">For security, access tokens are valid for <strong>1 hour</strong> only.<br />If your token expires, make another <strong>Create access token</strong> request.</div>
+    <div className="call-out--text">
+      For security, access tokens are valid for <strong>1 hour</strong> only.
+      <br />
+      If your token expires, make another <strong>Create access token</strong> request.
+    </div>
   </div>
 </div>
 
@@ -138,14 +143,15 @@ API Reference - [Create SDK session](ref:create-sdk-session)
   <div>
     <div className="call-out--title">Important</div>
     <div className="call-out--text">
-      • SDK validation codes are single use and expire after <strong>2 hours</strong>.<br />
-      • If the client stops in the middle of the workflow, you need to create a new SDK session.<br />
+      • SDK validation codes are single use and expire after <strong>2 hours</strong>.
+      <br />
+      • If the client stops in the middle of the workflow, you need to create a new SDK session.
+      <br />
       • When the client closes the app, the <code>validationCode</code> is invalidated and cleared from the cache.
     </div>
   </div>
 </div>
 
-  </div>
 </details>
 
 ---
@@ -156,8 +162,10 @@ API Reference - [Create SDK session](ref:create-sdk-session)
   </div>
   <div>
     <div className="call-out--title">Next steps</div>
-    <div className="call-out--text">Learn how to combine Fourthline products in your <a href="https://docs.fourthline.com/docs/idv-solutions">Identity Verification solution</a>.</div>
+    <div className="call-out--text">
+      Learn how to combine Fourthline products in your <a href="https://docs.fourthline.com/docs/idv-solutions">Identity Verification solution</a>.
+    </div>
   </div>
 </div>
 
-<a href="https://fourthline.com/contact-sales" className="custom-button">Get in touch</a> 
+<a href="https://fourthline.com/contact-sales" className="custom-button">Get in touch</a>
