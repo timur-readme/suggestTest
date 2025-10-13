@@ -37,25 +37,26 @@ The number of business days it takes for funds to become available is called the
   <summary>
     <strong>Fourthline supports receiving SEPA Direct Debit (SEPA DD) payments in EUR from the following countries:</strong>
   </summary>
+  <div>
 
-| Country        | ISO Code | Country       | ISO Code |
-| -------------- | -------- | ------------- | -------- |
-| Austria        | AT       | Italy         | IT       |
-| Belgium        | BE       | Latvia        | LV       |
-| Bulgaria       | BG       | Liechtenstein | LI       |
-| Croatia        | HR       | Lithuania     | LT       |
-| Cyprus         | CY       | Luxembourg    | LU       |
-| Czech Republic | CZ       | Malta         | MT       |
-| Denmark        | DK       | Netherlands   | NL       |
-| Estonia        | EE       | Norway        | NO       |
-| Finland        | FI       | Poland        | PL       |
-| France         | FR       | Portugal      | PT       |
-| Germany        | DE       | Romania       | RO       |
-| Greece         | GR       | Slovakia      | SK       |
-| Hungary        | HU       | Slovenia      | SI       |
-| Ireland        | IE       | Spain         | ES       |
-| Italy          | IT       | Sweden        | SE       |
-| United Kingdom | GB       | Switzerland   | CH       |
+| Country | ISO Code | Country | ISO Code |
+| --- | --- | --- | --- |
+| Austria | AT | Italy | IT |
+| Belgium | BE | Latvia | LV |
+| Bulgaria | BG | Liechtenstein | LI |
+| Croatia | HR | Lithuania | LT |
+| Cyprus | CY | Luxembourg | LU |
+| Czech Republic | CZ | Malta | MT |
+| Denmark | DK | Netherlands | NL |
+| Estonia | EE | Norway | NO |
+| Finland | FI | Poland | PL |
+| France | FR | Portugal | PT |
+| Germany | DE | Romania | RO |
+| Greece | GR | Slovakia | SK |
+| Hungary | HU | Slovenia | SI |
+| Ireland | IE | Spain | ES |
+| Italy | IT | Sweden | SE |
+| United Kingdom | GB | Switzerland | CH |
 
 <div className="call-out call-out__note">
   <div className="call-out--icon">
@@ -69,6 +70,7 @@ The number of business days it takes for funds to become available is called the
   </div>
 </div>
 
+  </div>
 </details>
 
 ## How to integrate
@@ -77,6 +79,7 @@ The number of business days it takes for funds to become available is called the
   <summary>
     <strong>APP Drop-in</strong>
   </summary>
+  <div>
 
 You can enable SEPA DD within your existing workflow. The instructions below describe only the additional steps required specifically for SEPA Direct Debit.
 
@@ -152,6 +155,7 @@ API Reference - [Create SDK session](ref:create-sdk-session)
   </div>
 </div>
 
+  </div>
 </details>
 
 ---
