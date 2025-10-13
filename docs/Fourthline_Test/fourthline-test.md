@@ -34,6 +34,36 @@ With SEPA DD, it can take up to two business days for funds to be refunded to th
 
 <img src="https://files.readme.io/5bbc534-Inline_Status.svg" alt="Status icon" style={{ verticalAlign: 'middle' }} />
 
+## SEPA Direct Debit availability
+
+<details>
+  <summary>
+    <strong>Fourthline supports receiving SEPA Direct Debit (SEPA DD) payments in EUR from the following countries:</strong>
+  </summary>
+  <div>
+
+| Country | ISO Code | Country | ISO Code |
+| --- | --- | --- | --- |
+| Austria | AT | Italy | IT |
+| Belgium | BE | Latvia | LV |
+| Bulgaria | BG | Liechtenstein | LI |
+| Croatia | HR | Lithuania | LT |
+| Cyprus | CY | Luxembourg | LU |
+| Czech Republic | CZ | Malta | MT |
+| Denmark | DK | Netherlands | NL |
+| Estonia | EE | Norway | NO |
+| Finland | FI | Poland | PL |
+| France | FR | Portugal | PT |
+| Germany | DE | Romania | RO |
+| Greece | GR | Slovakia | SK |
+| Hungary | HU | Slovenia | SI |
+| Ireland | IE | Spain | ES |
+| Italy | IT | Sweden | SE |
+| United Kingdom | GB | Switzerland | CH |
+
+  </div>
+</details>
+
 ## Test Details/Summary
 
 <details>
