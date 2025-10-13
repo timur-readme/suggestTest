@@ -83,16 +83,16 @@ With SEPA DD, it can take up to two business days for funds to be refunded to th
     <strong>APP Drop-in</strong>
   </summary>
 
-You can enable SEPA DD within your existing workflow.
+  You can enable SEPA DD within your existing workflow.
 
-### Steps
+  ### Steps
 
-**1. Authenticate**
+  **1. Authenticate**
 
-Create an access token to authenticate in our API:
+  Create an access token to authenticate in our API:
 
-- You provide your Fourthline API key.
-- You receive an `access_token`.
+  - You provide your Fourthline API key.
+  - You receive an `access_token`.
 
 </details>
 
