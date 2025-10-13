@@ -94,6 +94,8 @@ Create an access token to authenticate in our API:
 - You provide your Fourthline API key.
 - You receive an `access_token`.
 
+<Recipe slug="create-access-token" title="Create access token" />
+
 API Reference - [Create access token](ref:create-access-token)
 
 <div className="call-out call-out__caution">
@@ -124,6 +126,8 @@ Create the App Drop-in session:
 
 - You provide the `workflowId`.
 - You receive a `validationCode` to pass to the SDK in your backend.
+
+<Recipe slug="create-app-drop-in-sdk-session" title="Create App Drop-in SDK session" />
 
 API Reference - [Create SDK session](ref:create-sdk-session)
 
