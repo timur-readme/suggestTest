@@ -89,8 +89,6 @@ Create an access token to authenticate in our API:
 * You provide your Fourthline API key.
 * You receive an `access_token`.
 
-<Recipe slug="create-access-token" title="Create access token" />
-
 API Reference – [Create access token](ref:create-access-token)
 
 <div class="call-out call-out__caution">
