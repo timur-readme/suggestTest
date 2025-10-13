@@ -75,4 +75,4 @@ With SEPA DD, it can take up to two business days for funds to be refunded to th
 This is test content inside details.
 
   </div>
-</details>
+</details> 
