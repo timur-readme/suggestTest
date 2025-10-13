@@ -61,6 +61,18 @@ With SEPA DD, it can take up to two business days for funds to be refunded to th
 | Italy | IT | Sweden | SE |
 | United Kingdom | GB | Switzerland | CH |
 
+<div className="call-out call-out__note">
+  <div className="call-out--icon">
+    <img src="https://files.readme.io/ad2486a-Inline_Note.svg" alt="Note icon" />
+  </div>
+  <div>
+    <div className="call-out--title">Note</div>
+    <div className="call-out--text">
+      SEPA Direct Debit transactions must be denominated in <strong>EUR</strong>, but payments can originate from banks located in any <strong>SEPA member country</strong>.
+    </div>
+  </div>
+</div>
+
   </div>
 </details>
 
@@ -75,4 +87,4 @@ With SEPA DD, it can take up to two business days for funds to be refunded to th
 This is test content inside details.
 
   </div>
-</details> 
+</details>
