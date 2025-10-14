@@ -5,6 +5,4 @@ hidden: false
 metadata:
   robots: index
 ---
-<img src="https://drive.google.com/file/d/1q-4bc-v77gW1IPi0xl1-kICaApMzDYOi/view?usp=sharing" /> 
-
-<br />
+![Demo animation](https://files.readme.io/your-gif.gif
