@@ -119,8 +119,6 @@ Create an access token to authenticate in our API:
 * You provide your Fourthline API key.
 * You receive an `access_token`.
 
-<Recipe slug="create-access-token" title="Create access token" />
-
 API Reference – [Create access token](ref:create-access-token)
 
 <div class="call-out call-out__caution">
@@ -154,8 +152,6 @@ Upload the client's mobile phone number for them to receive the passcode SMS to 
 * You provide the `workflowId` and the phone number.
 * A successful response is empty.
 
-<Recipe slug="upload-mobile-phone-number" title="Upload mobile phone number" />
-
 API Reference – [Upload mobile phone number](ref:upload-mobile-phone-number)
 
 ***
@@ -168,8 +164,6 @@ Create the App Drop-in session:
   <li>Provide the <code>workflowId</code>.</li>
   <li>Receive a <code>validationCode</code> to pass to the SDK in your backend.</li>
 </ul>
-
-<Recipe slug="create-app-drop-in-sdk-session" title="Create App Drop-in SDK session" />
 
 API Reference – [Create SDK session](ref:create-sdk-session)
 
@@ -207,8 +201,6 @@ Create an access token to authenticate in our API:
 * You provide your Fourthline API key.
 * You receive an `access_token`.
 
-<Recipe slug="create-access-token" title="Create access token" />
-
 API Reference – [Create access token](ref:create-access-token)
 
 <div class="call-out call-out__caution">
@@ -242,8 +234,6 @@ Upload the client's mobile phone number for them to receive the passcode SMS to 
 * You provide the `workflowId` and the phone number.
 * A successful response is empty.
 
-<Recipe slug="upload-mobile-phone-number" title="Upload mobile phone number" />
-
 API Reference – [Upload mobile phone number](ref:upload-mobile-phone-number)
 
 ***
@@ -256,8 +246,6 @@ Create the App Drop-in session:
   <li>Provide the <code>workflowId</code>.</li>
   <li>Receive a <code>validationCode</code> to pass to the SDK in your backend.</li>
 </ul>
-
-<Recipe slug="create-app-drop-in-sdk-session" title="Create App Drop-in SDK session" />
 
 API Reference – [Create SDK session](ref:create-sdk-session)
 
